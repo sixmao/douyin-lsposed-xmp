@@ -10,6 +10,9 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        // Xposed API (de.robv.android.xposed:api:82) is NOT on Maven Central,
+        // it is only hosted here - this was the build failure.
+        maven { url 'https://api.xposed.info/' }
     }
 }
 rootProject.name = "DouyinXmpHook"
